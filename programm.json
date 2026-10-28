@@ -1,0 +1,9 @@
+{
+    "id": "sampler",
+    "name": "Sampler",
+    "beschreibung": "Eigene Samples auf die Tasten deines Keyboards legen (RD-2000 & jedes MIDI-Gerät)",
+    "ansicht": "Inhalt.qml",
+    "groesse": [900, 620],
+    "taste": "",
+    "bereich": true
+}

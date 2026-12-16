@@ -1,12 +1,12 @@
 # Sampler
 
-Eigene Samples auf die Tasten deines Keyboards legen (RD-2000 & jedes MIDI-Gerät)
+Put your own samples on the keys of your keyboard (RD-2000 & any MIDI device)
 
-## Aufbau
-- `programm.json` – Kennung, Name, Groesse, Taste (Vertrag der Werkstatt)
-- `Inhalt.qml` – Ansicht; `Stil.qml` – Aussehen der Shell
-- `fenster/shell.qml` – eigenes Fenster ohne Shell; `start.sh` – oeffnen
+## Structure
+- `programm.json` – id, name, size, key (the Werkstatt contract)
+- `Inhalt.qml` – the view; `Stil.qml` – the shell's look
+- `fenster/shell.qml` – its own window without a shell; `start.sh` – open
 
-## Entscheidungen
+## Decisions
 
-## Pruefen
+## Testing
